@@ -26,6 +26,7 @@ toc:
 
 ### 2027
 
+* 54th International Symposium on Computer Architecture ([ISCA 2027](https://iscaconf.org/isca2027/))
 * 10th Annual Conference on Machine Learning and Systems ([MLSys 2027](https://mlsys.org/))
 * 38th IEEE International Symposium on Software Reliability Engineering ([ISSRE 2027](https://conf.researchr.org/home/issre-2027))
 * 18th ACM/SPEC International Conference on Performance Engineering ([ICPE 2027](https://icpe2027.spec.org/))

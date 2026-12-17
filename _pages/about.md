@@ -1,11 +1,10 @@
 ---
 layout: home
 permalink: /
-description: "Cláudia Brito — Assistant Researcher in AI for Systems and Systems for AI at INESC TEC / HASLab and Invited Assistant Professor at the University of Minho."
-role: "Assistant Researcher at [INESC TEC](https://www.inesctec.pt/en), [HASLab](https://dsr-haslab.github.io/)<br>Invited Assistant Professor at the [University of Minho](https://www.uminho.pt/EN)"
+description: "Cláudia Brito — Assistant Researcher in AI for Systems and Systems for AI at INESC TEC / HASLab."
+role: "Assistant Researcher at [INESC TEC](https://www.inesctec.pt/en), [HASLab](https://dsr-haslab.github.io/)"
 affiliation:
   - HASLab, INESC TEC
-  - Universidade do Minho
   - Braga, Portugal
 news_limit: 6              # news items shown (edit them in _data/news.yml)
 recent_publications: 5     # newest-year papers shown (from _data/publications.yml)

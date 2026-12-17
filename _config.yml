@@ -6,7 +6,7 @@ locale                   : "en-US"
 title                    : "Cláudia Brito"
 title_separator          : "-"
 name                     : "Cláudia Brito"
-description              : "Cláudia Brito — Assistant Researcher in AI for Systems and Systems for AI at INESC TEC / HASLab and Invited Assistant Professor at the University of Minho."
+description              : "Cláudia Brito — Assistant Researcher in AI for Systems and Systems for AI at INESC TEC / HASLab."
 url                      : https://claudiavmbrito.github.io
 baseurl                  : ""
 repository               : "claudiavmbrito/claudiavmbrito.github.io"

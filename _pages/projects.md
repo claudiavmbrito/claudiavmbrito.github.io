@@ -53,13 +53,6 @@ permalink: /projects/
 **Description:** Understanding the workload characteristics of HPC applications to develop an intelligent, workload-aware storage system, including AI-driven storage management and workload classification and prediction.  
 **Partners:** INESC TEC, TACC
 
-### DisaggregatedHPC: Towards energy-efficient, software-managed resource disaggregation in HPC infrastructures
-
-**Role:** Researcher  
-**Period:** 2025 -- Present  
-**Description:** Research on designing a software-managed resource disaggregation framework for large-scale HPC infrastructures.  
-**Partners:** INESC TEC, NIAR
-
 ### BCD.S+M: Modular Blockchain Data Storage and Management System with AI
 
 **Role:** Researcher  
@@ -86,6 +79,13 @@ permalink: /projects/
 ***
 
 ## Completed Projects
+
+### DisaggregatedHPC: Towards energy-efficient, software-managed resource disaggregation in HPC infrastructures
+
+**Role:** Researcher  
+**Period:** 2025 -- 2026  
+**Description:** Research on designing a software-managed resource disaggregation framework for large-scale HPC infrastructures.  
+**Partners:** INESC TEC, NIAR
 
 ### GreenDat.AI: Energy-efficient AI-ready Data Spaces
 

@@ -253,6 +253,8 @@ h2 { font: 800 1.375rem/1.25 var(--display); letter-spacing: -.01em; margin: 0 0
 .prose > h2:first-child { margin-top: 2.25rem; }
 .prose h3:not([class]) { font: 800 1.0625rem/1.35 var(--display); margin: 2rem 0 .5rem; }
 .prose h2 + h3:not([class]) { margin-top: 1.25rem; }
+/* pages with years only (Teaching, Awards): h2 for the outline, h3 size for the eye */
+.prose > h2.sub { font: 800 1.0625rem/1.35 var(--display); letter-spacing: normal; margin: 2rem 0 .5rem; padding: 0; border: 0; }
 .prose :is(ul, ol):not([class]) { padding-left: 1.15rem; margin: 0 0 1rem; }
 .prose :is(ul, ol):not([class]) > li { margin-bottom: .5rem; padding-left: .25rem; }
 .prose ul:not([class]) > li::marker { content: "■  "; font-size: .55em; color: var(--ink); }

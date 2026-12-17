@@ -1,8 +1,7 @@
 # claudiavmbrito.github.io
 
 Personal academic website of **Cláudia Brito** — Assistant Researcher at
-[INESC TEC / HASLab](https://www.inesctec.pt/en) and Invited Assistant Professor at
-the [University of Minho](https://www.uminho.pt/EN). Research focus: AI for Systems
+[INESC TEC / HASLab](https://www.inesctec.pt/en). Research focus: AI for Systems
 and Systems for AI.
 
 Live at **[claudiavmbrito.github.io](https://claudiavmbrito.github.io)**.

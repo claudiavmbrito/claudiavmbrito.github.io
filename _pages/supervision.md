@@ -9,7 +9,7 @@ state_marks: true
 
 {% include recruiting.html %}
 
-I have supervised **4 PhD students** and **31 MSc students** (17 completed, 14 ongoing), along with research mentorship projects.  
+I have supervised **4 PhD students** and **31 MSc students** (21 completed, 10 ongoing), along with research mentorship projects.  
 
 
 ***
@@ -47,17 +47,17 @@ I have supervised **4 PhD students** and **31 MSc students** (17 completed, 14 o
 * **Nuno Matos.** *Adaptable I/O library for Medical Imaging Workloads.* Co-advised with João Paulo. University of Minho. (ongoing)
 * **Manuel Carvalho.** *I/O optimizations for Medical Imaging Workloads.* Co-advised with João Paulo. University of Minho. (ongoing)
 * **Augusto Campos.** *User-focused HPC Job Monitoring and Analysis System.* Co-advised with António Sousa. University of Minho. (ongoing)
-* **João Abreu.** *Intelligent Resource Allocation in HPC.* Co-advised with António Sousa. University of Minho. (ongoing)
+* **João Abreu.** *Intelligent Resource Allocation in HPC.* Co-advised with António Sousa. University of Minho. *Finished: 18/20*
 * **Paulo Pinto.** *Data Optimization Mechanisms in Intrusion Detection Systems.* Co-advised with João Marco. University of Minho. (ongoing)
 * **João Cardoso.** *Benchmarking of LLMs Inference in Medical Diagnosis.* Co-advised with António Sousa and Alícia Oliveira. University of Minho. (ongoing)
-* **Beatriz Macedo.** *Medical Q&A and Treatment Recommendation Using LLMs in HPC Environments.* Co-advised with António Sousa and Alícia Oliveira. University of Minho. (ongoing)
-* **André Sousa.** *Pipeline for Medical Image Anonymisation in HPC environments.* Co-advised with António Sousa and Beatriz Cepa. University of Minho. (ongoing)
+* **Beatriz Macedo.** *Medical Q&A and Treatment Recommendation Using LLMs in HPC Environments.* Co-advised with António Sousa and Alícia Oliveira. University of Minho. *Finished: 17/20*
+* **André Sousa.** *Pipeline for Medical Image Anonymisation in HPC environments.* Co-advised with António Sousa and Beatriz Cepa. University of Minho. *Finished: 19/20*
 
 ***
 ### 2024/2025
 
 * **Ana Sousa.** *Classifying Alzheimer’s Disease through Federated Learning and 3D Brain MRIs.* Co-advised with António Sousa, Beatriz Cepa and Alícia Oliveira. University of Minho. *Finished: 18/20*
-* **Ricardo Araújo.** *Neuroimaging analysis pipeline leveraging open-source frameworks in distributed environments.* Co-advised with António Sousa and Beatriz Cepa. University of Minho. (ongoing)
+* **Ricardo Araújo.** *Neuroimaging analysis pipeline leveraging open-source frameworks in distributed environments.* Co-advised with António Sousa and Beatriz Cepa. University of Minho. *Finished: 16/20*
 * **Alexandre Fernandes.** *Energy Monitoring System for Large-Scale Infrastructures.* Co-advised with Ricardo Macedo, University of Minho. *Finished: 19/20*
 * **Carlos Machado.** *An NVMe-oriented I/O scheduler for reducing energy consumption.* Co-advised with João Paulo and Ricardo Macedo, University of Minho. (ongoing)
 * **Miguel Braga.** *GPU Energy Control for LLMs.* Co-advised with Ricardo Macedo, University of Minho. *Finished: 19/20*

@@ -11,8 +11,8 @@ Research in AI for systems and systems for AI
 2024 --- current
 
 **Invited Assistant Professor, University of Minho**  
-Teaching and supervising students in the MSc in Medical Informatics, BSc and MSc in Computer Science, and MSc in Advanced Computing  
-2022 --- current
+Taught and supervised students in the MSc in Medical Informatics, BSc and MSc in Computer Science, and MSc in Advanced Computing  
+2022 --- 2026
 
 **Research Assistant (PhD student), HASLab INESC TEC**  
 Research in distributed and privacy-preserving machine learning  
